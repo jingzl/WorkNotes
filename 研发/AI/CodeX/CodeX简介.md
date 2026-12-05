@@ -42,6 +42,7 @@ winget install OpenAI.Codex
 ```
 经过实际安装发现，通过codex启动，似乎都是终端界面，和CLI一样，看来是哪里搞错了。
 在微软商店中似乎已经升级合并到 ChatGPT桌面版中了，找不到单独的Codex App了。
+直接在微软商店中安装ChatGPT即可。
 
 ### 2.4 Codex IDE 插件
 直接在VSCode中添加即可。
@@ -53,7 +54,7 @@ winget install OpenAI.Codex
 
 使用CC-Switch配置国内源的多种模型来使用CodeX。CC-Switch配置好后，直接接管CLI，无需额外配置。
 
-
+测试发现，在ChatGPT桌面应用中，同样使用系统默认的配置目录（C:\Users\xxxx\.codex），CC-Switch接管，在CC-Switch中配置到模型代理，对于ChatGPT桌面版同样适用。
 
 
 
