@@ -63,7 +63,7 @@ Wants=network-online.target
 
 [Service]
 Type=oneshot
-ExecStart=/root/miniconda3/bin/certbot renew -q --no-self-upgrade
+ExecStart=/usr/bin/certbot -q renew --no-random-sleep-on-renew
 PrivateTmp=true
 EOF
 ```
@@ -94,6 +94,7 @@ journalctl -u certbot-renew.service -n 30 --no-pager
 ```
 注意：
 `certbot.service` 是 **Type=oneshot**（一次性服务），它是由 **`certbot.timer`** 来调用的，而不是通过 `enable` 启动。只需要 **enable certbot.timer** 就足够了，不需要 enable certbot.service。
+
 
 
 
