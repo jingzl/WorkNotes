@@ -1,3 +1,11 @@
+
+MiniConda
+[System requirements - Anaconda](https://www.anaconda.com/docs/getting-started/miniconda/system-requirements)
+[Windows graphical installer - Anaconda](https://www.anaconda.com/docs/getting-started/miniconda/install/windows-gui-install)
+
+
+
+
 2026年10月
 阿里云的相关源已关闭，404错误。
 使用清华源（ .condarc ）：
@@ -16,6 +24,8 @@ custom_channels:
   menpo: https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud
   simpleitk: https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud
 ```
+
+
 
 
 
