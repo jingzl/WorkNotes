@@ -30,10 +30,14 @@ frpc作为服务启动时，Windows服务管理器（SCM）在等待frpc响应�
 - **I/O** 标签页：
     - **Output (stdout)**：`C:\Programs\frp_0.71.0\logs\frpc.log`
     - **Error (stderr)**：`C:\Programs\frp_0.71.0\logs\frpc_error.log`
+**注意**：Arguments的地方，如果路径有空格，则必须带上双引号，否则报错。`-c "C:\Program Files\frp_0.71.0\frpc.toml"`
 处理完毕后，重启服务：
 ``` Shell
 # 启动
 .\nssm.exe start frpc
+
+# 重新编辑
+.\nssm.exe edit frpc
 
 # 查看状态
 .\nssm.exe status frpc
@@ -46,6 +50,7 @@ frpc作为服务启动时，Windows服务管理器（SCM）在等待frpc响应�
 
 ## 3. SSH
 参考：[适用于 Windows 的 OpenSSH 服务器配置 | Microsoft Learn](https://learn.microsoft.com/zh-cn/windows-server/administration/OpenSSH/openssh-server-configuration)
+先通
 1）**服务器上添加安装 OpenSSH**，并启动（已管理员权限启动终端）。
 ```BASH
 # 确认服务在运行
