@@ -29,7 +29,12 @@
 - **邮件系统：** Foxmail，直接下载最新版本
 - **阅读软件：** NeetReader**（[EPUB阅读器 | TXT阅读器 | Neat Reader | 超赞的全平台电子书阅读器，全球百万用户共同的选择](https://www.neat-reader.cn/)）
 - **XShell / XFtp**：[https://www.xshell.com/zh/free-for-home-school/](https://www.xshell.com/zh/free-for-home-school/) （中文版），在网站上找到HOME版，免费。需要填入邮箱进行激活。
+
+远程控制：
+- **UU远程**[网易UU远程官网 - 免费远程控制软件 - 真4K、真免费、真好用](https://uuyc.163.com/)
 - **向日葵**：[贝锐向日葵远程控制软件-远程桌面连接控制-远程协助/远程办公/运维管理工具](https://sunlogin.oray.com/)
+
+
 - **搜狗输入法**
 - **荐片**：[荐片官网](https://jianpian25.com//#/home)
 - [**爱思助手**官网-安全好用的苹果设备管理软件](https://www.i4.cn/)
