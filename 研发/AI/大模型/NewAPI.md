@@ -123,6 +123,10 @@ docker compose down
 2）针对**阿里云百炼平台**（[https://bailian.console.aliyun.com/](https://bailian.console.aliyun.com/)），添加渠道时，如果使用官方地址，则不用填写baseURL，保持NewAPI的内置默认就行，否则容易出错。
 注意：在百炼平台上可以查询到的模型，但在渠道中通过“获取模型列表” 无法查询到（可能只是查询到一部分模型），这个时候可以通过“自定义模型名称”，然后“填入”，然后在测试页面进行模型测试即可。
 
+**token plan方式**：key类似：sk-sp-xxxxxx，在 API地址中填写：
+https://token-plan.cn-beijing.maas.aliyuncs.com ，系统会自动补全。选择模型时使用快捷操作--**从上游获取**，从列表中选择模型即可。
+
+
 ## 3.3 设置价格
 在系统设置--分组与模型定价设置 中选择渠道中的模型，进行定价设置。
 
