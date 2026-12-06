@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ac48205a86836634",
+        "id": "f46862378b76cf2c",
         "type": "tabs",
         "children": [
           {
-            "id": "82da310f35ae198d",
+            "id": "fb0dd22d9e5d7a5d",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "研发/AI/IDE/AI开发环境架构.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "AI开发环境架构"
             }
           }
         ]
@@ -92,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "研发/AI/X-LAB/TSmartCall研究.md",
+                "file": "研发/AI/IDE/AI开发环境架构.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +106,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "TSmartCall研究 的反向链接列表"
+              "title": "反向链接"
             }
           },
           {
@@ -154,13 +158,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "欢迎.md",
-                "followCursor": false,
+                "file": "研发/AI/IDE/AI开发环境架构.md",
+                "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "欢迎 的大纲"
+              "title": "大纲"
             }
           },
           {
@@ -169,11 +173,12 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "calendar"
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -192,53 +197,52 @@
       "bases:新建数据库": false
     }
   },
-  "active": "82da310f35ae198d",
+  "active": "fb0dd22d9e5d7a5d",
   "lastOpenFiles": [
-    "研发/LBS/GeoServer.md",
-    "研发/服务器/Docker.md",
-    "研发/LBS",
-    "研发/服务器/Conda源.md",
-    "研发/AI/多模态RAG/多模态RAG开源仓库.md",
-    "研发/AI/股票量化/股票量化开源仓库.md",
-    "研发/AI/ClaudeCode/2. ClaudeCode使用.md",
-    "研发/AI/ClaudeCode/9. 常见问题.md",
-    "研发/AI/ClaudeCode/1. ClaudeCode简介.md",
+    "研发/AI/IDE/CC-Switch.md",
+    "研发/AI/IDE/Free-ClaudeCode.md",
+    "研发/assets/cc-switch-20261206184626.png",
+    "研发/AI/大模型/NewAPI.md",
+    "研发/AI/大模型/OLLAMA.md",
+    "研发/assets/NewAPI-20261205-1.png",
+    "研发/README.md",
     "README.md",
-    "SUMMARY.md",
-    "管理/工作物语.md",
+    "研发/AI/README.md",
+    "研发/TechBoard.md",
+    "研发/AI/IDE/AI开发环境架构.md",
+    "研发/AI/IDE/AI开发方法.md",
+    "研发/工具收集.md",
+    "研发/服务器/Let's Encrypt自动SSL证书.md",
+    "研发/语言/TypeScript.md",
+    "研发/assets/TypeScript-20261126-5.png",
+    "研发/assets/TypeScript-20261126-4.png",
+    "研发/assets/TypeScript-20261126-3.png",
+    "研发/assets/TypeScript-20261126-1.png",
+    "研发/assets/TypeScript-20261126-2.png",
+    "研发/语言/Go.md",
+    "研发/AI/术语表/AIFAQ.md",
+    "研发/AI/术语表/AIDE术语.md",
+    "研发/AI/术语表/AI通用术语.md",
+    "研发/WishList(电脑工具清单).md",
+    "研发/服务器/Docker.md",
+    "研发/服务器/记录在内网windows上开启远程SSH和RDP的过程.md",
+    "研发/服务器/AI服务器.md",
+    "研发/服务器/ubuntu系统初始化.md",
+    "研发/服务器/Conda源.md",
+    "研发/服务器/Auth.md",
+    "产品/POC.md",
+    "研发/LBS",
     "管理/assets/工作物语-20261019215215.png",
     "管理/assets",
-    "管理/公司管理/公司体系设计.md",
-    "管理/研发规范/软件研发过程及文档清单（精简版）.md",
-    "管理/研发规范/研发规范.md",
-    "管理/项目管理/项目管理.md",
     "管理/研发规范",
-    "研发/开源/开源收集.md",
-    "研发/算法/algorithm.md",
-    "研发/WishList(电脑工具清单).md",
-    "研发/工具收集.md",
-    "研发/X-LAB/TSmartCall研究.md",
-    "研发/X-LAB/TRuView研究.md",
-    "研发/X-LAB/FreeSwitch.md",
-    "管理/XProgrammer非程序员.md",
-    "产品/POC.md",
-    "管理/团队的准则.md",
-    "管理/case.md",
     "研发/assets/FCC-20261005173544.png",
     "研发/assets/FCC-20261005173424.png",
-    "研发/assets/FCC-20261005173354.png",
-    "研发/assets/FCC-20261005172600.png",
     "研发/AI/IDE",
     "研发/AI/数字人",
     "研发/AI/大模型",
     "管理/公司管理",
     "1.dev",
     "研发/硬件",
-    "修炼/读书笔记",
-    "研发/assets/开源许可证-20260809113602.png",
-    "产品/趣图/百虾大战_2026.jpg",
-    "产品/趣图/AICoder_2026.jpg",
-    "研发/assets/ClaudeCode-20260627221306.png",
-    "研发/assets/ClaudeCode-20260627220944.png"
+    "修炼/读书笔记"
   ]
 }
